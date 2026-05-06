@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MiniStore"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:usesCleartextTraffic="true">
+        <activity android:name=".ui.customer.ProfileActivity" />
+        <activity android:name=".ui.customer.ContactActivity" />
+        <activity android:name=".ui.customer.CartActivity" />
+
+        <activity android:name=".ui.customer.MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        
+        <!-- Optional other activities declared for navigation -->
+        <activity android:name=".ui.customer.ProductDetailActivity" />
+        <activity android:name=".ui.customer.AllProductsActivity" />
+        <activity android:name=".ui.customer.NotificationActivity" />
+        <activity android:name=".ui.customer.CheckoutActivity" />
+        <activity android:name=".ui.customer.VNPayActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="ministore" android:host="payment" android:path="/vnpay"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.customer.OrderHistoryActivity" />
+        <activity android:name=".ui.customer.OrderDetailActivity" />
+        <activity android:name=".ui.customer.ChangePasswordActivity" />
+        <activity android:name=".ui.auth.LoginActivity" />
+        <activity android:name=".ui.auth.RegisterActivity" />
+        <activity android:name=".ui.auth.ResetPasswordActivity" />
+        <activity android:name=".ui.auth.NewPasswordActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="ministore" android:host="reset-password"/>
+            </intent-filter>
+        </activity>
+        
+        <!-- Admin Activities -->
+        <activity android:name=".ui.admin.AdminMainActivity" />
+        <activity android:name=".ui.admin.AdminProductsActivity" />
+        <activity android:name=".ui.admin.AdminProductEditActivity" />
+        <activity android:name=".ui.admin.AdminCategoriesActivity" />
+        <activity android:name=".ui.admin.AdminCategoryEditActivity" />
+        <activity android:name=".ui.admin.AdminUsersActivity" />
+        <activity android:name=".ui.admin.AdminUserEditActivity" />
+        <activity android:name=".ui.admin.AdminOrdersActivity" />
+        <activity android:name=".ui.admin.AdminOrderDetailActivity" />
+        <activity android:name=".ui.admin.AdminStatisticsActivity" />
+    </application>
+
+</manifest>

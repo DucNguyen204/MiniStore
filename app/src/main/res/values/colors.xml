@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#1F1D1D</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand palette matching mock -->
+    <color name="ms_primary">#1F1D1D</color> <!-- green accent -->
+    <color name="ms_on_primary">#FFFFFFFF</color>
+    <color name="ms_secondary">#8E8E93</color> <!-- neutral gray -->
+    <color name="ms_surface">#FFF6F3F8</color> <!-- pastel background -->
+    <color name="ms_on_surface">#333333</color>
+    <color name="ms_outline">#E0E0E0</color>
+    
+    <!-- legacy names used by some layouts -->
+    <color name="primary_color">#1F1D1D</color>
+    <color name="color_text">#2ECC71</color>
+    <color name="color_text2">#F39C12</color>
+
+    
+    <!-- Additional colors for checkout -->
+    <color name="primary">#1F1D1D</color>
+    <color name="gray_light">#F0F0F0</color>
+    
+    <!-- Additional colors for buttons -->
+    <color name="danger">#FF6B6B</color>
+    <color name="blue_button">#2196F3</color>
+    <color name="gray_disabled">#BDBDBD</color>
+</resources>

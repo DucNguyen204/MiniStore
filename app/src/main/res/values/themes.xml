@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MiniStore" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ms_primary</item>
+        <item name="colorOnPrimary">@color/ms_on_primary</item>
+        <item name="colorSecondary">@color/ms_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/ms_surface</item>
+        <item name="colorOnSurface">@color/ms_on_surface</item>
+        <item name="android:statusBarColor">@color/ms_surface</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowBackground">@color/ms_surface</item>
+    </style>
+
+    <style name="Theme.MiniStore" parent="Base.Theme.MiniStore" />
+</resources>

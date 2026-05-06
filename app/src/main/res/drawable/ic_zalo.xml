@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    
+  
+    <path
+        android:fillColor="#0068FF"
+        android:pathData="M28,4C14.75,4 4,14.75 4,28s10.75,24 24,24 24,-10.75 24,-24S41.25,4 28,4z"/>
+    
+ 
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,16h24v4.5H16V16z"/>
+    
+    <!-- Đường chéo từ trên phải xuống dưới trái -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,20.5L17,37.5h4.5L41.5,20.5H37z"/>
+    
+    <!-- Đường dưới ngang -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,33h24v4.5H16V33z"/>
+</vector>
